@@ -1,0 +1,3 @@
+00001 Tenis de mesa
+00002 Futsal
+00003 Handbol
